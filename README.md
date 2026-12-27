@@ -43,7 +43,7 @@ Every version is on the [Releases](../../releases) page, with what changed in it
 
 ## Status
 
-This is the first version. It has been tested in emulators of the IIe (enhanced and not enhanced) and of the IIgs, with a simulated modem, and XMODEM against the program lrzsz. It has not yet been tested on a real Apple II, with a real modem, or on a IIc. Suggestions and error reports are welcome in [Issues](../../issues).
+A2Term has been tested in emulators of the IIe (enhanced and not enhanced) and of the IIgs, with a simulated modem, and XMODEM against the program lrzsz. It has not yet been tested on a real Apple II, with a real modem, or on a IIc. Suggestions and error reports are welcome in [Issues](../../issues).
 
 ## More
 
