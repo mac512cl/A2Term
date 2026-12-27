@@ -1,0 +1,77 @@
+# A2Term 1.0: User Guide
+
+Designed by José Ricci. Rotterdam, The Netherlands, December 27, 2026.
+Code written with Claude.
+
+This is a short guide. The complete manual, `A2Term-1.0-Manual.pdf`, comes with
+the disk images. OA is the Open Apple key (Command on a IIgs).
+
+## Installation
+
+Choose the disk image that suits your machine. They are in ProDOS block order.
+
+| Image | When to use it |
+|---|---|
+| `A2Term-DeskTop-32MB.hdv` | Emulators, and devices that work as a hard disk |
+| `A2Term-DeskTop-800K.po` | 3.5-inch drives, with Apple II DeskTop |
+| `A2Term-800K.po` | 3.5-inch drives, to start straight in A2Term |
+| `A2Term-140K.po` | 5.25-inch drives |
+
+- **A hard disk you already have:** copy the file A2TERM.SYSTEM and the folder A2TERM to the same folder.
+- Leave the disk in the drive and do not write-protect it: A2Term reads parts of itself from it and keeps the phone book there.
+- A2Term uses the memory of the /RAM disk. It warns you before it starts if /RAM holds files.
+
+## The modem
+
+1. Connect the modem to the serial port: slot 2 is usual on a IIe, and the modem port on a IIc or IIgs.
+2. On a Super Serial Card, set the jumper block to MODEM, and switch SW2-6 to on (interrupts). Without interrupts, use 1200 baud or less.
+3. Choose Setup > Modem and Port (OA-P): the slot, the speed of the modem, and 8N1.
+4. Choose Terminal on the start screen (OA-O), type AT and press Return. The modem should answer OK.
+
+## Calling
+
+1. Choose Phone Book (OA-B), mark a free line and press E. Fill in the name and the number, and choose OK.
+2. Back on the start screen, choose the name and press Return, or click it.
+3. When you are done, leave the bulletin board with its own command, or choose Phone > Hang Up (OA-H).
+
+OA-N dials a number that is not in the book.
+
+## Keys
+
+Menus open with Escape and the arrows, or with the mouse. OA-? shows the keys.
+
+| Key | What it does | Key | What it does |
+|---|---|---|---|
+| OA-O | Open the terminal | OA-F | Full screen, and back |
+| OA-B | Phone book | OA-Up, OA-Down | Older lines |
+| OA-N | Dial a number | OA-E | Send Escape |
+| OA-H | Hang up | OA-L | Clear the screen |
+| OA-R | Receive a file (XMODEM) | OA-D | Start screen, without hanging up |
+| OA-S | Send a file (XMODEM) | OA-P | Modem and Port |
+| OA-K | Start or end the capture | OA-M | Send the setup of the modem |
+| OA-T | Send a text file | OA-Q | Quit |
+
+On the full screen, the key Escape goes to the other side.
+
+## Files
+
+- **Receive:** ask the bulletin board to send with XMODEM. When it says that it is ready, press OA-R, choose the kind of file and the name.
+- **Send:** tell the bulletin board that you will send with XMODEM, press OA-S and choose the file.
+- **Capture** (OA-K) keeps what comes in a text file until you press OA-K again.
+- XMODEM needs the format 8N1. Files get some extra bytes at the end, up to a full block: that is how XMODEM works.
+
+## Problems
+
+| What you see | What to do |
+|---|---|
+| No serial port in the slot | Choose the slot in Setup > Modem and Port |
+| Nothing comes back after AT | Check the cable, the speed and, on a Super Serial Card, the jumper block |
+| Strange characters | Other speed, or 7E1 instead of 8N1 |
+| Everything you type appears twice | Turn off Show what I type |
+| You do not see what you type | Turn on Show what I type |
+| Letters are missing | Use XON/XOFF or RTS, a lower speed, and SW2-6 on |
+| All text on one line | Setup > Terminal, Next line after each Return that comes |
+
+## Terms of use
+
+A2Term is free for personal use. See `LICENSE.txt`.
