@@ -1,9 +1,9 @@
-# A2Term 1.1: User Guide
+# A2Term 1.2: User Guide
 
-Designed by José Ricci. Rotterdam, The Netherlands, December 28, 2026.
+Designed by José Ricci. Rotterdam, The Netherlands, December 29, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Term-1.1-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Term-1.2-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -35,6 +35,14 @@ With this network card no modem is needed.
 1. Connect the card to your router. If it does not give out addresses (DHCP), set one in Setup > Network. In an emulator, leave that empty; if it does not find names, A2Term asks the public server Quad9 (9.9.9.9), or the DNS that you set there.
 2. Choose Setup > Modem and Port (OA-P), and the slot of the card. The start screen then says Uthernet II.
 3. The number is the name or the address, and the port after a colon: `bbs.example.com:6502`. Without a port it is 23.
+
+## The FujiNet
+
+A FujiNet on a SmartPort (IIc, IIgs, or a SmartPort card in a IIe) works too, without a modem.
+
+1. Give the FujiNet your Wi-Fi network with its own program, CONFIG.
+2. Choose Setup > Modem and Port (OA-P), and the slot of the SmartPort: 5 on a IIc and a IIgs, often 5 or 7 on a IIe, and 7 in the emulator FujiNet Go. The start screen then says FujiNet.
+3. The number is written as for the Uthernet II. While the FujiNet calls, the Apple II waits for some seconds.
 
 ## Calling
 
@@ -84,6 +92,7 @@ Choose in Setup > Terminal, or for each number of the phone book:
 | Nothing comes back after AT | Check the cable, the speed and, on a Super Serial Card, the jumper block |
 | No answer from the network | Check the cable and the router (DHCP), or set an address in Setup > Network |
 | There is no computer with that name | Check the name, set another DNS in Setup > Network, or try an address with numbers |
+| No answer. Is the name right? | With a FujiNet: check the name and the port |
 | Strange characters | Other speed, or 7E1 instead of 8N1 |
 | Everything you type appears twice | Turn off Show what I type |
 | You do not see what you type | Turn on Show what I type |

@@ -1,5 +1,11 @@
 # Changelog
 
+## Software v1.2 – 2026-12-29
+
+- **FujiNet:** A2Term calls bulletin boards through a FujiNet, with telnet. Choose the slot of its SmartPort in Setup > Modem and Port, and write the name or the address as the number, with the port after a colon: `bbs.example.com:6502`.
+- ZMODEM and XMODEM work through the FujiNet too, and A2Term can start from a disk of the same FujiNet.
+- The modem and the Uthernet II work as before. The phone book and the settings of versions 1.0 and 1.1 (the file PHONES) can be used in 1.2.
+
 ## Software v1.1 – 2026-12-28
 
 - **Uthernet II:** A2Term calls bulletin boards through the network, with telnet. Choose the slot of the card in Setup > Modem and Port, and write the name or the address as the number, with the port after a colon: `bbs.example.com:6502`.
